@@ -2,7 +2,7 @@
 
 Sistema web para administrar una guardería: registra el día completo de cada niño, de la entrada a la salida, y cada persona del equipo ve solo lo que le corresponde.
 
-![Panel general en tema claro](docs/capturas/panel-claro.png)
+
 
 ## Qué hace
 
