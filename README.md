@@ -46,7 +46,8 @@ Node.js 20, Express, MySQL 8, bcryptjs, jsonwebtoken, multer y Docker. La págin
 Requisitos: [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 
 ```bash
-git clone <url-de-este-repositorio>
+Abre powersehell y ubica la ruta donde instalarás el proyecto usando cd (y la ruta), debes tener GitHub previamente instalado. 
+git clone https://github.com/Luisillopiojillo/guarderia-la-oruga
 cd guarderia-la-oruga
 docker compose up -d --build
 ```
