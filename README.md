@@ -62,6 +62,10 @@ Los demás usuarios se crean desde el Panel general con el perfil de Administrad
 
 > Las contraseñas de MySQL en `docker-compose.yml` son de ejemplo. Cámbialas antes de usar el sistema con datos reales.
 
+Abre http://localhost:8080.
+
+Si se crea una base de datos llamada guardería o guarderia_db elimínalas ya que estas son meramente de prueba. Una vez eliminadas crea nuevamente una también llamada guarderia_db. Posterior a esto, en el apartado de importar, con la base de datos que se acaba de crear seleccionada, se importa el archivo guarderia_db, cargada en este mismo repositorio, ya que de lo contrario el sistema no funcionará correctamente al carecer de tablas y columnas necesarias.
+
 ## Estructura
 
 ```
