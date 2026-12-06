@@ -73,6 +73,7 @@ src/index.js        Servidor: seguridad, permisos, tablas y rutas de la API
 public/index.html   Página: estilos, íconos, pantallas y lógica de cada módulo
 public/fonts/       Tipografía Inter (funciona sin internet)
 init.sql            Tablas base y usuarios de prueba
+guarderia_db.sql    Base de datos completa
 docs/               Requisitos y capturas
 ```
 
